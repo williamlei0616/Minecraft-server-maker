@@ -1,11 +1,22 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-02T02:35:16.438Z",
+  "generatedAt": "2026-12-04T07:57:32.675Z",
   "latest": {
     "release": "26.3",
-    "snapshot": "26.4-pre-3"
+    "snapshot": "26.4-rc-1"
   },
   "versions": [
+    {
+      "id": "26.4-rc-1",
+      "type": "snapshot",
+      "releaseTime": "2026-12-03T12:29:10+00:00",
+      "jar": {
+        "url": "https://piston-data.mojang.com/v1/objects/5beed0a6d37bae91cc6553a71298a7c3db0af5e8/server.jar",
+        "sha1": "5beed0a6d37bae91cc6553a71298a7c3db0af5e8",
+        "size": 64186483
+      },
+      "javaMajor": 25
+    },
     {
       "id": "26.4-pre-3",
       "type": "snapshot",
