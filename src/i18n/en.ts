@@ -9,6 +9,9 @@ export const en: Messages = {
     helpTitle: 'Help · Minecraft Server Builder',
     helpDescription:
       'Fixes for the most common problems when starting a Minecraft server: Java, the window that closes, friends who cannot join and more.',
+    privacyTitle: 'Privacy · Minecraft Server Builder',
+    privacyDescription:
+      'What this site stores and what it does not: no accounts, no cookies, nothing about your server settings leaves your browser.',
   },
   site: {
     name: 'Minecraft Server Builder',
@@ -20,6 +23,7 @@ export const en: Messages = {
       'Not affiliated with Mojang or Microsoft. Minecraft is a trademark of Mojang Synergies AB. The zip never contains the game: the start script downloads it from Mojang on your computer and checks it is genuine.',
     eulaLink: 'Minecraft EULA',
     help: 'Help',
+    privacy: 'Privacy',
     language: 'Language',
   },
   langNotice: {
@@ -408,6 +412,55 @@ export const en: Messages = {
     extraNone: 'Nothing changed',
     extraOne: '1 setting changed',
     extraMany: '{n} settings changed',
+  },
+  hosting: {
+    title: 'Want it online all the time?',
+    text: 'The zip runs the server on your own computer, so it is only online while your computer is on and the window is open. A hosted server stays up for you, for a monthly fee.',
+    link: 'Look at {name}',
+    disclosure:
+      'This is an affiliate link: if you sign up we may earn a commission, at no extra cost to you. The builder works the same either way.',
+  },
+  privacy: {
+    intro:
+      'Short version: this site has no accounts and sets no cookies. The answers you pick stay in your browser, and your settings and maps are never sent to us.',
+    sections: [
+      {
+        title: 'What stays on your computer',
+        body: [
+          'Your answers are kept in this browser tab so a trip to the help page does not lose them. They are cleared when you close the tab. If you turn on "Remember my answers on this computer", they are kept in this browser until you turn it off. The EULA tick, maps and passwords are never saved.',
+          'A map you pick is read inside your browser and packed into the zip there. It is never uploaded. The username you type is written into the start script in your zip and goes nowhere else.',
+          'A share link holds your answers after the <code>#</code> in the address. That part of an address is never sent to a server.',
+        ],
+      },
+      {
+        title: 'What the web host sees',
+        body: [
+          'The site is served by Google Firebase Hosting. Like any web host, it handles each request, which includes your IP address, your browser type and the page you asked for, and it may keep ordinary server logs for running and protecting the service.',
+        ],
+      },
+      {
+        title: 'Mojang',
+        body: [
+          'The start script in your zip runs on your computer and contacts Mojang directly: to download the server file, and, if you listed any usernames, to look them up. This site is not involved in those requests.',
+        ],
+      },
+      {
+        title: 'Cookies and ads',
+        body: [
+          'This site sets no cookies and shows no ads. If that ever changes, this page will say so first.',
+        ],
+      },
+      {
+        title: 'Questions',
+        body: ['To report a problem or ask something, <issues>open an issue on GitHub</issues>.'],
+      },
+    ],
+    analytics: {
+      title: 'Visit counting',
+      body: [
+        'To learn which pages people use, the site counts visits with a service that sets no cookies and builds no profile of you. It sees the page you opened, roughly where you are (country level), your browser and your device type. It never sees your answers, usernames or maps.',
+      ],
+    },
   },
   notice: {
     shared: 'The answers from the link are filled in. Check them, then accept the EULA yourself.',

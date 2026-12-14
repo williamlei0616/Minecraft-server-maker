@@ -6,6 +6,7 @@ import { useEffect, useState } from 'react';
 import { loadVersions, type VersionsFile } from '@/core';
 import { useI18n } from '@/i18n/I18n';
 import { BASE, EULA_URL, LangNotice, SiteFooter, SiteHeader } from './shell';
+import { HostingNote } from './HostingNote';
 import { javaRanges } from './javaTable';
 
 const ADOPTIUM_URL = 'https://adoptium.net/temurin/releases/';
@@ -105,6 +106,7 @@ export function Help() {
               ))}
             </section>
           ))}
+          <HostingNote />
         </div>
       </main>
       <SiteFooter />

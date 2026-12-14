@@ -5,9 +5,9 @@
 import { useEffect, useState } from 'react';
 import { useI18n } from '@/i18n/I18n';
 import { LOCALES, LOCALE_INFO, pagePath, type Locale, type Page } from '@/i18n';
+import { BASE } from '@/site';
 
-/** Where the site is served from (a Pages subpath, or empty). */
-export const BASE = process.env.NEXT_PUBLIC_BASE_PATH ?? '';
+export { BASE };
 export const EULA_URL = 'https://aka.ms/MinecraftEULA';
 
 /** The current URL fragment (#gameplay, #java, ...), kept up to date. Empty before the page loads. */
@@ -113,14 +113,15 @@ export function LangNotice({ page }: { page: Page }) {
 }
 
 export function SiteFooter() {
-  const { m } = useI18n();
+  const { locale, m } = useI18n();
   return (
     <footer className="foot">
       <p>{m.site.footer}</p>
-      <p>
+      <p className="footlinks">
         <a href={EULA_URL} target="_blank" rel="noopener noreferrer">
           {m.site.eulaLink}
         </a>
+        <a href={`${BASE}${pagePath(locale, 'privacy')}`}>{m.site.privacy}</a>
       </p>
     </footer>
   );

@@ -626,6 +626,37 @@ code {
 .foot p {
   max-width: 70ch;
 }
+.footlinks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 20px;
+}
+
+/* Optional hosting suggestion (only rendered when a provider is configured) */
+.hosting {
+  margin-top: 20px;
+  padding: 14px 16px;
+  border: 2px solid var(--print);
+  border-radius: 6px;
+  background: var(--tint);
+}
+.hosting h3 {
+  margin: 0 0 6px;
+  font-size: 1rem;
+}
+.hosting p {
+  margin: 6px 0 0;
+  font-size: 0.9375rem;
+}
+.hosting a {
+  color: var(--print);
+  font-weight: 700;
+  text-underline-offset: 3px;
+}
+.hosting .disclosure {
+  color: var(--soft);
+  font-size: 0.875rem;
+}
 
 @media (max-width: 1040px) {
   .layout {

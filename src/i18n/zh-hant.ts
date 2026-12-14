@@ -9,6 +9,9 @@ export const zhHant: Messages = {
       '選好設定，下載一個小小的 zip，連按兩下一個檔案，你的 Minecraft 伺服器就會依照你的設定啟動。',
     helpTitle: '說明 · Minecraft 伺服器產生器',
     helpDescription: '開伺服器時最常見問題的解法：Java、視窗一閃就關、朋友無法加入等等。',
+    privacyTitle: '隱私權 · Minecraft 伺服器產生器',
+    privacyDescription:
+      '這個網站會儲存什麼、不會儲存什麼：沒有帳號、沒有 Cookie，你的伺服器設定不會離開你的瀏覽器。',
   },
   site: {
     name: 'Minecraft 伺服器產生器',
@@ -20,6 +23,7 @@ export const zhHant: Messages = {
       '與 Mojang 或 Microsoft 無關。Minecraft 是 Mojang Synergies AB 的商標。這個 zip 裡不含遊戲本體：啟動檔案會在你的電腦上從 Mojang 下載，並檢查檔案是否正版。',
     eulaLink: 'Minecraft EULA',
     help: '說明',
+    privacy: '隱私權',
     language: '語言',
   },
   langNotice: {
@@ -380,6 +384,53 @@ export const zhHant: Messages = {
     extraOne: '修改了 1 項設定',
     extraMany: '修改了 {n} 項設定',
     empty: '空白',
+  },
+  hosting: {
+    title: '想讓伺服器一直在線上嗎？',
+    text: '這個 zip 會在你自己的電腦上執行伺服器，所以只有在你的電腦開著、視窗也開著的時候才能玩。代管伺服器則會一直為你運作，需要按月付費。',
+    link: '看看 {name}',
+    disclosure:
+      '這是推薦連結：如果你註冊，我們可能會獲得佣金，你不需要多付任何費用。無論你用不用，產生器的功能都一樣。',
+  },
+  privacy: {
+    intro:
+      '簡單來說：這個網站沒有帳號，也不會設定 Cookie。你選的答案只留在你的瀏覽器裡，你的設定和地圖都不會傳給我們。',
+    sections: [
+      {
+        title: '留在你電腦上的資料',
+        body: [
+          '你的答案會暫存在這個瀏覽器分頁裡，這樣去說明頁再回來也不會不見。關閉分頁後就會清除。如果你開啟「在這台電腦上記住我的答案」，答案會留在這個瀏覽器裡，直到你關閉為止。EULA 勾選、地圖和密碼永遠不會被儲存。',
+          '你選的地圖是在瀏覽器內讀取並打包進 zip，絕不會上傳。你輸入的使用者名稱只會寫進 zip 裡的啟動檔案，不會傳到其他地方。',
+          '分享連結把你的答案放在網址的 <code>#</code> 後面。網址中的這一段不會被送到任何伺服器。',
+        ],
+      },
+      {
+        title: '網站主機看得到什麼',
+        body: [
+          '這個網站由 Google Firebase Hosting 提供。和所有網站主機一樣，它會處理每一個請求，內容包括你的 IP 位址、瀏覽器類型和你要求的頁面，並可能為了營運與保護服務而保留一般的伺服器紀錄。',
+        ],
+      },
+      {
+        title: 'Mojang',
+        body: [
+          'zip 裡的啟動檔案在你的電腦上執行，並直接連線到 Mojang：下載伺服器檔案，以及（如果你列了使用者名稱）查詢這些名稱。這些請求與本網站無關。',
+        ],
+      },
+      {
+        title: 'Cookie 與廣告',
+        body: ['這個網站不設定 Cookie，也沒有廣告。如果之後有變動，會先在這一頁說明。'],
+      },
+      {
+        title: '有問題嗎？',
+        body: ['要回報問題或提問，請<issues>到 GitHub 開一個 issue</issues>。'],
+      },
+    ],
+    analytics: {
+      title: '訪客統計',
+      body: [
+        '為了了解大家使用哪些頁面，網站會使用一個不設定 Cookie、也不會建立你個人檔案的服務來計算訪問次數。它能看到你開啟的頁面、大約的位置（國家層級）、瀏覽器和裝置類型，但看不到你的答案、使用者名稱或地圖。',
+      ],
+    },
   },
   notice: {
     shared: '已填入連結裡的答案。請檢查一下，然後自己決定是否同意 EULA。',

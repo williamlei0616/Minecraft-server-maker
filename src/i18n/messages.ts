@@ -45,8 +45,20 @@ export interface HelpTopic {
   after?: string[];
 }
 
+export interface PrivacySection {
+  title: string;
+  body: string[];
+}
+
 export interface Messages {
-  meta: { title: string; description: string; helpTitle: string; helpDescription: string };
+  meta: {
+    title: string;
+    description: string;
+    helpTitle: string;
+    helpDescription: string;
+    privacyTitle: string;
+    privacyDescription: string;
+  };
   site: {
     name: string;
     reassure: string;
@@ -55,6 +67,7 @@ export interface Messages {
     footer: string;
     eulaLink: string;
     help: string;
+    privacy: string;
     language: string;
   };
   langNotice: { text: string; link: string; dismiss: string };
@@ -249,6 +262,14 @@ export interface Messages {
     extraNone: string;
     extraOne: string;
     extraMany: string;
+  };
+  /** A paid hosting suggestion; only shown when a provider is configured. {name} */
+  hosting: { title: string; text: string; link: string; disclosure: string };
+  privacy: {
+    intro: string;
+    sections: PrivacySection[];
+    /** Only shown when visit counting is turned on for the build. */
+    analytics: PrivacySection;
   };
   notice: { shared: string; badShare: string; dismiss: string };
   help: {

@@ -26,6 +26,23 @@ npm run bundle -- 26.3 --user Notch --set max-tick-time=120000 --map "My World" 
 npm run e2e        # build a bundle and run its start script for real (needs Java 21+, internet)
 ```
 
+## Site settings (optional)
+
+The deploy workflow reads these as repository variables (Settings > Secrets and variables >
+Actions > Variables). They are public: they end up in the built pages. Leave any unset and that
+feature simply stays off.
+
+| Variable                      | Effect                                                                                                                                              |
+| ----------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `SITE_URL`                    | Public address, used for canonical links, the sitemap and `robots.txt`. Set it once a custom domain exists (default: the Firebase address).         |
+| `CF_ANALYTICS_TOKEN`          | Turns on Cloudflare Web Analytics (free, cookie-free).                                                                                              |
+| `PLAUSIBLE_DOMAIN`            | Turns on Plausible instead (used only if no Cloudflare token).                                                                                      |
+| `HOSTING_URL`, `HOSTING_NAME` | Shows a clearly labelled "hosted server" suggestion (an https affiliate link and the provider's name) on the download-done panel and the help page. |
+
+When analytics is on, the privacy page gains a "Visit counting" section automatically. If you
+ever add ads or a cookie-based tool, update `privacy` in `src/i18n/en.ts` and `zh-hant.ts` first,
+and add a consent banner for EU visitors.
+
 ## Structure
 
 The UI is a Next.js app with `output: 'export'` (static files only, no server).

@@ -24,6 +24,7 @@ import { QuestionRow, type VersionPicker } from './QuestionRow';
 import type { MapInfo } from './readMap';
 import { Review, type Problem, type ReviewGroup } from './Review';
 import { BASE, EULA_URL, LangNotice, SiteFooter, SiteHeader } from './shell';
+import { HostingNote } from './HostingNote';
 import { StepBar, type StepState } from './StepBar';
 import {
   QUESTIONS,
@@ -811,6 +812,7 @@ export function Builder() {
               <p className="java">
                 {rich(m.done.help, {}, { help: (c) => <a href={helpHref}>{c}</a> })}
               </p>
+              <HostingNote />
               <div className="actions">
                 {zip && (
                   <button

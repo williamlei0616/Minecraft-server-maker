@@ -190,5 +190,7 @@ describe('where each language lives', () => {
     expect(pagePath('en', 'help')).toBe('/help/');
     expect(pagePath('zh-hant', 'home')).toBe('/zh-hant/');
     expect(pagePath('zh-hant', 'help')).toBe('/zh-hant/help/');
+    expect(pagePath('en', 'privacy')).toBe('/privacy/');
+    expect(pagePath('zh-hant', 'privacy')).toBe('/zh-hant/privacy/');
   });
 });
