@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "id": "26.4-snapshot-2",
-  "jarSha1": "e6cac6e2fa35d5847e60dede721ec75f7a28c34d",
+  "id": "26.4.1-rc-1",
+  "jarSha1": "3421d558ac681505722d22bead7ce1d317265e54",
   "javaMajor": 25,
-  "dataVersion": 5120,
+  "dataVersion": 5137,
   "launch": {
     "bundler": true,
     "nogui": "--nogui",
@@ -133,6 +133,10 @@
     {
       "key": "initial-enabled-packs",
       "default": "vanilla"
+    },
+    {
+      "key": "key-rotation-period-seconds",
+      "default": "60"
     },
     {
       "key": "level-name",

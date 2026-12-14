@@ -1,173 +1,30 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-08T02:02:39.034Z",
+  "generatedAt": "2026-12-14T14:09:29.790Z",
   "latest": {
-    "release": "26.3",
-    "snapshot": "26.4-rc-2"
+    "release": "26.4",
+    "snapshot": "26.4.1-rc-1"
   },
   "versions": [
     {
-      "id": "26.4-rc-2",
+      "id": "26.4.1-rc-1",
       "type": "snapshot",
-      "releaseTime": "2026-12-07T15:21:27+00:00",
+      "releaseTime": "2026-12-10T10:08:56+00:00",
       "jar": {
-        "url": "https://piston-data.mojang.com/v1/objects/da315bf704ae877f94da7f535e7ce13fdc88fe05/server.jar",
-        "sha1": "da315bf704ae877f94da7f535e7ce13fdc88fe05",
-        "size": 64186392
+        "url": "https://piston-data.mojang.com/v1/objects/3421d558ac681505722d22bead7ce1d317265e54/server.jar",
+        "sha1": "3421d558ac681505722d22bead7ce1d317265e54",
+        "size": 64186880
       },
       "javaMajor": 25
     },
     {
-      "id": "26.4-rc-1",
-      "type": "snapshot",
-      "releaseTime": "2026-12-03T12:29:10+00:00",
+      "id": "26.4",
+      "type": "release",
+      "releaseTime": "2026-12-08T09:55:40+00:00",
       "jar": {
-        "url": "https://piston-data.mojang.com/v1/objects/5beed0a6d37bae91cc6553a71298a7c3db0af5e8/server.jar",
-        "sha1": "5beed0a6d37bae91cc6553a71298a7c3db0af5e8",
-        "size": 64186483
-      },
-      "javaMajor": 25
-    },
-    {
-      "id": "26.4-pre-3",
-      "type": "snapshot",
-      "releaseTime": "2026-12-01T13:01:32+00:00",
-      "jar": {
-        "url": "https://piston-data.mojang.com/v1/objects/c19f7697bf750d90313bac9abf9cfd3a7f2bf4b1/server.jar",
-        "sha1": "c19f7697bf750d90313bac9abf9cfd3a7f2bf4b1",
-        "size": 64186300
-      },
-      "javaMajor": 25
-    },
-    {
-      "id": "26.4-pre-2",
-      "type": "snapshot",
-      "releaseTime": "2026-11-27T10:00:38+00:00",
-      "jar": {
-        "url": "https://piston-data.mojang.com/v1/objects/63feac922579f0c3e0081bf1c41613de8feb5db9/server.jar",
-        "sha1": "63feac922579f0c3e0081bf1c41613de8feb5db9",
-        "size": 64149075
-      },
-      "javaMajor": 25
-    },
-    {
-      "id": "26.4-pre-1",
-      "type": "snapshot",
-      "releaseTime": "2026-11-24T12:48:31+00:00",
-      "jar": {
-        "url": "https://piston-data.mojang.com/v1/objects/7ade6b7bb19a6ffbc3185c9227ab1871bf17e00e/server.jar",
-        "sha1": "7ade6b7bb19a6ffbc3185c9227ab1871bf17e00e",
-        "size": 64146748
-      },
-      "javaMajor": 25
-    },
-    {
-      "id": "26.4-snapshot-10",
-      "type": "snapshot",
-      "releaseTime": "2026-11-17T16:02:02+00:00",
-      "jar": {
-        "url": "https://piston-data.mojang.com/v1/objects/d713516162441e0961e1ccfb85d8feeb01b50fd6/server.jar",
-        "sha1": "d713516162441e0961e1ccfb85d8feeb01b50fd6",
-        "size": 63998326
-      },
-      "javaMajor": 25
-    },
-    {
-      "id": "26.4-snapshot-9",
-      "type": "snapshot",
-      "releaseTime": "2026-11-17T12:58:45+00:00",
-      "jar": {
-        "url": "https://piston-data.mojang.com/v1/objects/c969aafcecae7859d466147c6847d63d28d545eb/server.jar",
-        "sha1": "c969aafcecae7859d466147c6847d63d28d545eb",
-        "size": 63998075
-      },
-      "javaMajor": 25
-    },
-    {
-      "id": "26.4-snapshot-8",
-      "type": "snapshot",
-      "releaseTime": "2026-11-10T14:20:05+00:00",
-      "jar": {
-        "url": "https://piston-data.mojang.com/v1/objects/5c4d729eca710d0a83b2d54a2cc94216b568385c/server.jar",
-        "sha1": "5c4d729eca710d0a83b2d54a2cc94216b568385c",
-        "size": 63590880
-      },
-      "javaMajor": 25
-    },
-    {
-      "id": "26.4-snapshot-7",
-      "type": "snapshot",
-      "releaseTime": "2026-11-03T13:08:56+00:00",
-      "jar": {
-        "url": "https://piston-data.mojang.com/v1/objects/0870c02432ef2391ba7c586c3e113e98406aea20/server.jar",
-        "sha1": "0870c02432ef2391ba7c586c3e113e98406aea20",
-        "size": 63476160
-      },
-      "javaMajor": 25
-    },
-    {
-      "id": "26.4-snapshot-6",
-      "type": "snapshot",
-      "releaseTime": "2026-10-27T13:40:29+00:00",
-      "jar": {
-        "url": "https://piston-data.mojang.com/v1/objects/a022ed5cfa7e7f8a52c91b21ecf5a976b5a516f9/server.jar",
-        "sha1": "a022ed5cfa7e7f8a52c91b21ecf5a976b5a516f9",
-        "size": 63440656
-      },
-      "javaMajor": 25
-    },
-    {
-      "id": "26.4-snapshot-5",
-      "type": "snapshot",
-      "releaseTime": "2026-10-20T12:15:06+00:00",
-      "jar": {
-        "url": "https://piston-data.mojang.com/v1/objects/ed041232700614aeaaf72a6ea88b7f58ca3f8e4a/server.jar",
-        "sha1": "ed041232700614aeaaf72a6ea88b7f58ca3f8e4a",
-        "size": 62548082
-      },
-      "javaMajor": 25
-    },
-    {
-      "id": "26.4-snapshot-4",
-      "type": "snapshot",
-      "releaseTime": "2026-10-13T12:05:46+00:00",
-      "jar": {
-        "url": "https://piston-data.mojang.com/v1/objects/46cf02cd84c4fe3417c094d2edb778df8722fe3d/server.jar",
-        "sha1": "46cf02cd84c4fe3417c094d2edb778df8722fe3d",
-        "size": 62483987
-      },
-      "javaMajor": 25
-    },
-    {
-      "id": "26.4-snapshot-3",
-      "type": "snapshot",
-      "releaseTime": "2026-10-06T12:54:26+00:00",
-      "jar": {
-        "url": "https://piston-data.mojang.com/v1/objects/2d89c95c030e635387448f332961074ce1adbb4b/server.jar",
-        "sha1": "2d89c95c030e635387448f332961074ce1adbb4b",
-        "size": 62458029
-      },
-      "javaMajor": 25
-    },
-    {
-      "id": "26.4-snapshot-2",
-      "type": "snapshot",
-      "releaseTime": "2026-09-29T11:32:57+00:00",
-      "jar": {
-        "url": "https://piston-data.mojang.com/v1/objects/e6cac6e2fa35d5847e60dede721ec75f7a28c34d/server.jar",
-        "sha1": "e6cac6e2fa35d5847e60dede721ec75f7a28c34d",
-        "size": 62330081
-      },
-      "javaMajor": 25
-    },
-    {
-      "id": "26.4-snapshot-1",
-      "type": "snapshot",
-      "releaseTime": "2026-09-22T13:38:53+00:00",
-      "jar": {
-        "url": "https://piston-data.mojang.com/v1/objects/1c5ef8ced87763278a406812e7f0932384c3bb44/server.jar",
-        "sha1": "1c5ef8ced87763278a406812e7f0932384c3bb44",
-        "size": 62324106
+        "url": "https://piston-data.mojang.com/v1/objects/61082a6d523bb729ae1e775a0c3c74bdee576c27/server.jar",
+        "sha1": "61082a6d523bb729ae1e775a0c3c74bdee576c27",
+        "size": 64185881
       },
       "javaMajor": 25
     },
