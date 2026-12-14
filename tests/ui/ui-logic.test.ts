@@ -40,21 +40,13 @@ describe('which questions a version cannot take', () => {
 
   it('the boundary is exactly 1.21.8 / 1.21.9 across every listed release', () => {
     const releases = versions.versions.filter((v) => v.type === 'release').map((v) => v.id);
-    const lacking = releases.filter((id) => 'pvp' in unavailableQuestions(profile(id)));
-    expect(lacking).toEqual(
-      expect.arrayContaining([
-        '1.21.9',
-        '1.21.10',
-        '1.21.11',
-        '26.1',
-        '26.1.1',
-        '26.1.2',
-        '26.2',
-        '26.3',
-      ]),
-    );
-    expect(lacking).not.toContain('1.21.8');
-    expect(lacking).toHaveLength(8);
+    const boundary = releases.indexOf('1.21.9');
+    expect(boundary).toBeGreaterThanOrEqual(0);
+    // Catalogue order determines which releases are newer, including future releases.
+    for (const question of ['pvp', 'commandBlocks'] as const) {
+      const lacking = releases.filter((id) => question in unavailableQuestions(profile(id)));
+      expect(lacking, question).toEqual(releases.slice(0, boundary + 1));
+    }
   });
 });
 

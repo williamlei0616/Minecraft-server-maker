@@ -31,6 +31,8 @@ const profile = (id: string) =>
 const entry = (id: string): VersionEntry => versions.versions.find((v) => v.id === id)!;
 const cfg = (over: Partial<ServerConfig> = {}): ServerConfig => ({
   ...defaultConfig(versions),
+  // These assertions use the recorded 26.3 entry and profile, regardless of today's latest.
+  versionId: '26.3',
   eulaAccepted: true,
   ...over,
 });

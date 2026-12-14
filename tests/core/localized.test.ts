@@ -24,6 +24,8 @@ const profile = JSON.parse(
 const entry = versions.versions.find((v) => v.id === '26.3')!;
 const cfg = (over: Partial<ServerConfig> = {}): ServerConfig => ({
   ...defaultConfig(versions),
+  // Keep the config paired with the entry and profile used by these language tests.
+  versionId: entry.id,
   eulaAccepted: true,
   ...over,
 });

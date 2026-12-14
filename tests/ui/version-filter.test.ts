@@ -1,16 +1,32 @@
-import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
-import type { VersionsFile } from '@/core';
 import { filterVersions, pickFromText, type VersionOption } from '@/ui/versionFilter';
 
-const file = JSON.parse(
-  readFileSync(new URL('../../public/versions.json', import.meta.url), 'utf8'),
-) as VersionsFile;
-const all: VersionOption[] = file.versions.map((v) => ({
-  id: v.id,
-  label: v.id,
-  newest: v.id === file.latest.release,
-  snapshot: v.type === 'snapshot',
+// Search behaviour uses fixed examples: the live catalogue may have no snapshots
+// after a release, and its newest release changes during the scheduled refresh.
+const latestRelease = '26.3';
+const all: VersionOption[] = [
+  '26.4-snapshot-7',
+  '26.3',
+  '26.2',
+  '1.21.11',
+  '1.21.10',
+  '1.21.9',
+  '1.21.8',
+  '1.21.7',
+  '1.21.6',
+  '1.21.5',
+  '1.21.4',
+  '1.21.3',
+  '1.21.2',
+  '1.21.1',
+  '1.21',
+  '1.20.4',
+  '1.19.4',
+].map((id) => ({
+  id,
+  label: id,
+  newest: id === latestRelease,
+  snapshot: id.includes('snapshot'),
 }));
 const releases = all.filter((o) => !o.snapshot);
 const ids = (list: VersionOption[]) => list.map((o) => o.id);
@@ -49,8 +65,10 @@ describe('filterVersions', () => {
   });
 
   it('understands "newest" and "latest"', () => {
-    expect(ids(filterVersions(all, 'newest'))).toEqual([file.latest.release]);
-    expect(ids(filterVersions(all, 'LATEST'))).toEqual([file.latest.release]);
+    for (const options of [all, releases]) {
+      expect(ids(filterVersions(options, 'newest'))).toEqual([latestRelease]);
+      expect(ids(filterVersions(options, 'LATEST'))).toEqual([latestRelease]);
+    }
   });
 
   it('is case-insensitive and finds test versions by name', () => {
@@ -66,7 +84,7 @@ describe('filterVersions', () => {
 
   it('never treats versions as numbers: 26.3 is newer than 1.21.4 only because of list order', () => {
     expect(ids(filterVersions(releases, '26.3'))).toEqual(['26.3']);
-    expect(ids(releases)[0]).toBe(file.latest.release);
+    expect(ids(releases)[0]).toBe(latestRelease);
   });
 });
 
