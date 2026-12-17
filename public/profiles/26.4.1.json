@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "id": "26.4.1-rc-1",
-  "jarSha1": "3421d558ac681505722d22bead7ce1d317265e54",
+  "id": "26.4.1",
+  "jarSha1": "20079a472e74225dc17f924ae69eb7710b372f58",
   "javaMajor": 25,
-  "dataVersion": 5137,
+  "dataVersion": 5141,
   "launch": {
     "bundler": true,
     "nogui": "--nogui",
